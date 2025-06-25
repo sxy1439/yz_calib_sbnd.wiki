@@ -12,3 +12,18 @@ make
 export SBND_DATA_PATH=/cvmfs/sbnd.opensciencegrid.org/products/sbnd/sbnd_data/
 export SBNDDATA_VERSION=v01_28_00
 ```
+Last two exports are needed when you're running macros with SCE correction.
+
+Then, to run yz correction macro, you'd need input flag depending on which input you want to run. Refer to `openInputFile` in `src/file_handling.cpp` for all the options available. You can also modify it to add your list of files you want to run. Don't forget to `make clean` and then `make` afterwards.
+
+So, to run with list of data dev files, in root:
+```
+.L yz_median_planes_sce.C
+yz_median_planes_sce("doData_dev")
+```
+Thereafter, to get dQ/dx before and after correction, `dqdxHists_yzOnly_planes_sce.C` macro can be used, which takes the above flag + output of YZ macro as the inputs. Here's an example:
+
+```
+.L dqdxHists_yzOnly_planes_sce.C
+dqdxHists_yzOnly_planes_sce("doData_dev", "../output_files/yz_data_dev.root")
+```
