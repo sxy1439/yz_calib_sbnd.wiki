@@ -19,11 +19,11 @@ Then, to run yz correction macro, you'd need input flag depending on which input
 So, to run with list of data dev files, in root:
 ```
 .L yz_median_planes_sce.C
-yz_median_planes_sce("doData_dev")
+yz_median_planes_sce("doData_v10_14_02")
 ```
 Thereafter, to get dQ/dx before and after correction, `dqdxHists_yzOnly_planes_sce.C` macro can be used, which takes the above flag + output of YZ macro as the inputs. Here's an example:
 
 ```
 .L dqdxHists_yzOnly_planes_sce.C
-dqdxHists_yzOnly_planes_sce("doData_dev", "../output_files/yz_data_dev.root")
+dqdxHists_yzOnly_planes_sce("doData_v10_14_02", "../output_files/2026Janfallprod_maps/yz_data2025_v10_14_02.root")
 ```
