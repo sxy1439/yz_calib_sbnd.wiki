@@ -2,7 +2,7 @@ Welcome to the yz_calib_sbnd wiki!
 
 Refer to `yz_median_planes_sce.C` if you want to obtain YZ non-uniformity correction after SCE correction, else use yz_median_planes.C for this correction without SCE correction.
 
-**Note** : There's an offline shift of 4.2cm applied on Z-position in the YZ correction macro + dQ/dx macros. This is done temporarily as the input files by far has geometry bug where Z dimension needs to be updated, see this issue in sbndcode https://github.com/SBNSoftware/sbndcode/issues/741.
+**Note** : There's an offline shift of 4.2cm applied on Z-position in the YZ correction macro + dQ/dx macros. This is done temporarily as the input files by far has geometry bug where Z dimension needs to be updated, see this issue in sbndcode https://github.com/SBNSoftware/sbndcode/issues/741.       ---- [UPDATE (02/10/2026): This has been fixed and I've tried to comment out or remove this shift from all the macros, but please remove it if I missed it]
 
 How to run the macro:
 
