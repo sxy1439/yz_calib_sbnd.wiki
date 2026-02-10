@@ -13,6 +13,7 @@ export SBND_DATA_PATH=/cvmfs/sbnd.opensciencegrid.org/products/sbnd/sbnd_data/
 export SBNDDATA_VERSION=v01_28_00
 ```
 Last two exports are needed when you're running macros with SCE correction.
+Do `make clean` and then `make` again if you've made any changes to `file_handling.*` macros.
 
 Then, to run yz correction macro, you'd need input flag depending on which input you want to run. Refer to `openInputFile` in `src/file_handling.cpp` for all the options available. You can also modify it to add your list of files you want to run. Don't forget to `make clean` and then `make` afterwards.
 
