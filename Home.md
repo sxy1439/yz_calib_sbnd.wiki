@@ -28,3 +28,4 @@ Thereafter, to get dQ/dx before and after correction, `dqdxHists_yzOnly_planes_s
 .L dqdxHists_yzOnly_planes_sce.C
 dqdxHists_yzOnly_planes_sce("doData_v10_14_02", "../output_files/2026Janfallprod_maps/yz_data2025_v10_14_02.root")
 ```
+To get the MC maps for inputs dataset corresponding to same version as data above (v10_14_02), use this flag - `doMC2025_v10_14_02`  
