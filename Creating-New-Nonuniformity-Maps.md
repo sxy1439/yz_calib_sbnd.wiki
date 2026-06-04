@@ -42,7 +42,9 @@ dcache:/pnfs/sbn/data_add/sbn_nd/poms_production/data/SBND2026A/v10_14_02_02/gen
 5. Copy the path and then remove /04 or whatever iteration of the file address you got cause you want the whole thing, not just that specific file location.
 
 
-6.  Now type  this into terminal: find /pnfs/sbn/data_add/sbn_nd/poms_production/data/SBND2026A/v10_14_02_02/gen2_BNB-Run1/calib/
+6.  Now type  this into terminal: 
+
+find /pnfs/sbn/data_add/sbn_nd/poms_production/data/SBND2026A/v10_14_02_02/gen2_BNB-Run1/calib/
 bnblight/ -name "hist_*.root" > _**nameoffileyouwanttogive.txt**_
 
 7. Go to file_handling.cpp and then to this section
