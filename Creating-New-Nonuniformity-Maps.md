@@ -33,8 +33,9 @@ Insert whatever samweb file name you copied into the _**bold and italicised**_ s
 
 This will spit out a ton of root file names on the terminal. 
 
-4. Copy one of the root files it spits out and then put this line into the terminal: samweb -e sbnd locate-file hist_reco2_data_EventBuilder5_p2_art1_run18313_4_strmBNBLight_20250310T223831-04f59051-af70-9b83-12e2-aff0895efb70.root
+4. Copy one of the root files it spits out and then put this line into the terminal: samweb -e sbnd locate-file __****hist_reco2_data_EventBuilder5_p2_art1_run18313_4_strmBNBLight_20250310T223831-04f59051-af70-9b83-12e2-aff0895efb70.root****__
 
+Once again, put the root files into the ****__italicised and bolded__**** section.
 You should get something like this: 
 
 dcache:/pnfs/sbn/data_add/sbn_nd/poms_production/data/SBND2026A/v10_14_02_02/gen2_BNB-Run1/calib/bnblight/04
