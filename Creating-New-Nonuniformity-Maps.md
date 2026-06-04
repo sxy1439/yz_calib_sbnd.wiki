@@ -52,6 +52,8 @@ bnblight/ -name "hist_*.root" > _**nameoffileyouwanttogive.txt**_
 
 And then modify the input name and what that input name should open. The file path should be the filepath of the txt file you just created.
 
+Also make sure the getOutputNameYZ function also has a corresponding output name and location.
+
 8. Now just run your root on src as usual.
 
 
