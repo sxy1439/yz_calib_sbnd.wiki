@@ -24,7 +24,7 @@ Gen 1 Samples : [SBND Generation 1 Analysis Sample List](https://docs.google.com
 
 Gen 2 Samples : [SBND Generation 2 Analysis Sample List](https://docs.google.com/document/d/1lOnvP7gMBJFHt85zKisvpGartl4eIAAlwhTWlxGs9QI/edit?usp=sharing)
 
-2. Now go into the GPVM terminal (remember to source your container and setup first because these definitions are accessible within SBND) and then preferably go to /exp/sbnd/app/users/kshiba/YZ_NonUniformity/srcs/yz_calib_sbnd/input_files (or wherever you have chosenn to clone the repo to) and then make a new folder with a name suitable for you to remember what production/run/gen sample is inside.
+2. Now go into the GPVM terminal (remember to source your container and setup first because these definitions are accessible within SBND) and then preferably go to /exp/sbnd/app/users/kshiba/YZ_NonUniformity/srcs/yz_calib_sbnd/input_files (or wherever you have chosen to clone the repo to as long as you can enter /input_files) and then make a new folder with a name suitable for you to remember what production/run/gen sample is inside.
 
 
 3. Now type this into the terminal: samweb -e sbnd list-files "defname:**_data_SBND2026A_gen2_BNB-Run1_v10_14_02_02_histreco2_sbnd_**"
