@@ -55,6 +55,6 @@ And then modify the input name and what that input name should open. The file pa
 
 Now, one extra thing to note is that you will have to change the hardcoded electron lifetime values in file_handler.cpp every time you are using a different run or devsample. You need to ask the person in charge of electron lifetimes to give you the value. 
 
-You can also find the electron lifetime value for that run (if it’s a simulation) by looking into sbndcode and track down which reco2 fcl used for producing the dataset u r using and try to find lines something like this -
+You can also find the electron lifetime value for that run (if it’s a simulation) by looking into sbndcode and track down which reco2 fcl used for producing the dataset you are using and try to find lines something like this -
 [https://github.com/SBNSoftware/sbndcode/blob/44eea48842defc7f9d21c89b7f0fb8f317883[…]standard/reco/detector_variations/reco2_data_elifetime_35ms.fcl](https://github.com/SBNSoftware/sbndcode/blob/44eea48842defc7f9d21c89b7f0fb8f3178837e0/sbndcode/JobConfigurations/standard/reco/detector_variations/reco2_data_elifetime_35ms.fcl#L9C1-L9C59)
 Which tells you the electron lifetime.
